@@ -1,11 +1,28 @@
-# AutoDiag AI — Android 9+ · target API 36 offline test APK
+# AutoDiag AI v1.0.3
 
-[Download the API 36 APK](https://github.com/vmarian91-prog/autodiag-ai-download/raw/refs/heads/main/AutoDiagAI-API36-v1.0.2.apk)
+[Download the APK](https://github.com/vmarian91-prog/autodiag-ai-download/raw/refs/heads/main/AutoDiagAI-v1.0.3-API36.apk)
 
-This prototype requires Android 9 (API 28) or newer and targets API 36 for newer Android privacy and security behavior. It is an offline test build, not a production release, and has not been tested on a physical device. The APK includes the DEX file at the standard package path and uses APK signing.
+## Compatibility
 
-Security settings: no internet permission, Android backup disabled, cleartext traffic disabled, and screen capture protection enabled. The APK is signed with a temporary test key and is not ready for Samsung Store publication. Android may ask you to allow installation from this source.
+- Minimum Android: API 28 (Android 9)
+- Declared target Android: API 36
+- Package: `ro.autodiag.ai.offline`
+- Version: `1.0.3` (`versionCode 4`)
+- 60 local catalog entries
+- No internet permission
+- Backup disabled
+- Cleartext traffic disabled
+- Screen capture protection enabled
 
-If an earlier AutoDiag AI test APK is installed, uninstall it before installing this build because the temporary test signing key changed. If Android blocks the download, allow your browser to install unknown apps, then open the downloaded APK.
+## Important
 
-The app contains a small, free MIT-licensed OBD-II dataset and works offline. It does not include full OEM-specific coverage or an online AI service.
+This is an offline test APK, signed with a temporary test signing key. It has not been tested on a physical Android device or emulator and is not ready for Play Store or Samsung Galaxy Store publication.
+
+Google Play Protect may block a sideloaded test APK. Do not disable Play Protect or bypass Samsung security. Installation and diagnosis require testing on your device.
+
+## Verification
+
+- APK is v3 signed and aligned
+- No Android permissions declared
+- Local catalog contains 60 unique entries
+- SHA-256: `6d592b54d397788e35fa884762a8f04053223a69fc3f8f8ec57c639c53e2dce2`
