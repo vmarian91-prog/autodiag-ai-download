@@ -1,6 +1,6 @@
 # AutoDiag AI — Android 9+ · target API 36 offline test APK
 
-[Download the APK](https://github.com/vmarian91-prog/autodiag-ai-download/raw/refs/heads/main/AutoDiagAI-offline-test.apk)
+[Download the API 36 APK](https://github.com/vmarian91-prog/autodiag-ai-download/raw/refs/heads/main/AutoDiagAI-API36-v1.0.2.apk)
 
 This prototype requires Android 9 (API 28) or newer and targets API 36 for newer Android privacy and security behavior. It is an offline test build, not a production release, and has not been tested on a physical device. The APK includes the DEX file at the standard package path and uses APK signing.
 
