@@ -2,6 +2,14 @@
 
 [Download the APK](https://github.com/vmarian91-prog/autodiag-ai-download/raw/refs/heads/main/AutoDiagAI-v1.2.0-icon.apk)
 
+## Online project source
+
+[Download the Android/backend source project](https://github.com/vmarian91-prog/autodiag-ai-download/raw/refs/heads/main/AutoDiagAI-online-project-source.zip)
+
+This is source code, not an installable APK. Online diagnosis requires Firebase,
+a deployed HTTPS backend, PostgreSQL, TLS-enabled Redis, and a server-side AI
+provider key. The current APK above is offline-only.
+
 ## Features
 
 - Expanded offline catalog: 18,805 definitions and 12,128 unique P/B/C/U codes
